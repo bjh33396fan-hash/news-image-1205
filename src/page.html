@@ -1,12 +1,15 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
-<!-- The World on Saturday 5 December 2026: 13 illustrated stories, 16 briefs, a map of where the
+<!-- The World on Saturday 5 December 2026: 13 illustrated stories, 22 briefs, a map of where the
      illustrated stories happened and a date check of the Friday stories left out. Every story here
      happened, or was first reported, on Saturday 5 December. Rendered at 1024x1024 to entry.png. -->
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1024px;height:1024px;background:#f4efe6;font-family:"DejaVu Sans","Liberation Sans",sans-serif;color:#1b1b1b;overflow:hidden;position:relative}
-header{height:104px;background:#14233c;color:#fff;padding:7px 18px 0;position:relative}
+header{height:98px;background:#14233c;color:#fff;padding:5px 18px 0;position:relative}
+.day{height:24px;margin:6px 12px 0;background:#14233c;border-radius:6px;display:flex;align-items:center;gap:14px;padding:0 10px;font-size:12.5px;color:#fff;white-space:nowrap;overflow:hidden}
+.day .lab{color:#f2c14e;font-weight:bold;letter-spacing:1px;font-size:11.5px}
+.day b{color:#f2c14e}
 .kicker{font-size:13px;letter-spacing:4px;color:#f2c14e;font-weight:bold}
 .right{position:absolute;right:18px;top:8px;font-size:11.5px;letter-spacing:1.5px;color:#d6dbe6;font-weight:bold}
 h1{font-family:"DejaVu Serif",serif;font-size:52px;line-height:56px;font-weight:bold;letter-spacing:-1px}
@@ -17,11 +20,12 @@ h1{font-family:"DejaVu Serif",serif;font-size:52px;line-height:56px;font-weight:
 .nums div.n{border-left:1px solid #e2dbcf;padding:0 8px;line-height:1}
 .nums .n b{display:block;font-family:"DejaVu Serif",serif;font-size:24px;color:#14233c}
 .nums .n span{font-size:11px;color:#444;white-space:nowrap}
-.big{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 12px 0;height:270px}
+.big{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 12px 0;height:252px}
 .row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:6px 12px 0;height:150px}
 .card{background:#fff;border:1px solid #d8d0c2;border-radius:9px;overflow:hidden;display:flex;flex-direction:column;position:relative}
 .art{height:46px;flex:none;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.big .art{height:70px}
+.big .art{height:60px}
+.big .art svg{height:60px;width:auto}
 .num{position:absolute;left:6px;top:6px;width:22px;height:22px;border-radius:11px;background:#b3261e;color:#fff;font-weight:bold;font-size:12.5px;display:flex;align-items:center;justify-content:center;z-index:2}
 .big .num{width:28px;height:28px;border-radius:14px;font-size:16px}
 .body{padding:4px 8px 5px;flex:1;display:flex;flex-direction:column}
@@ -39,12 +43,12 @@ p{font-size:12px;line-height:14.5px;color:#333;flex:1}
 .big .src{font-size:11px}
 .chip{font-size:9.5px;font-weight:bold;color:#fff;padding:2px 5px;border-radius:3px;flex:none}
 .big .chip{font-size:11px;padding:3px 7px}
-.ok{background:#2e7d32}.off{background:#1f4e99}.claim{background:#c26a00}
+.ok{background:#2e7d32}.off{background:#1f4e99}.claim{background:#7a3e9d}.warn{background:#c26a00}
 .bottom{display:grid;grid-template-columns:250px 1fr;gap:8px;margin:6px 12px 0;height:208px}
 .box{background:#fff;border:1px solid #d8d0c2;border-radius:9px;padding:5px 10px;overflow:hidden}
 .box .t{font-size:11px;font-weight:bold;color:#b3261e;letter-spacing:1px}
 .bl{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;margin-top:2px}
-.bl div{font-size:13px;line-height:22px;white-space:nowrap;overflow:hidden;border-bottom:1px solid #eee5d8}
+.bl div{font-size:12px;line-height:15.5px;white-space:nowrap;overflow:hidden;border-bottom:1px solid #eee5d8}
 .bl div b{color:#b3261e;font-size:10.5px;letter-spacing:0.5px;margin-right:5px}
 footer{position:absolute;left:0;right:0;bottom:0;height:52px;background:#14233c;color:#d6dbe6;padding:5px 16px;font-size:11px;line-height:15px}
 footer b{color:#f2c14e}
@@ -52,7 +56,7 @@ footer b{color:#f2c14e}
 <body>
 <header>
   <div class="kicker">THE WORLD IN ONE DAY</div>
-  <div class="right">29 STORIES · 6 CONTINENTS · DATED 5 DEC</div>
+  <div class="right">35 STORIES · 6 CONTINENTS · DATED 5 DEC</div>
   <h1>Saturday 5 December 2026</h1>
   <div class="sub"><b>Hostages killed at a Pakistan gold mine · Saudis hit back at the Houthis · Fort Hood gunman executed</b></div>
 </header>
@@ -64,8 +68,10 @@ footer b{color:#f2c14e}
   <div class="n"><b>$40,833</b><span>bitcoin low, since Jan '24</span></div>
   <div class="n"><b>1:17 pm</b><span>Hasan pronounced dead</span></div>
   <div class="n"><b>30+</b><span>killed in Plateau, Nigeria</span></div>
-  <div class="n"><b>37</b><span>toxic-liquor deaths, India</span></div>
+  <div class="n"><b>37</b><span>liquor deaths, India</span></div>
 </div>
+
+<div class="day"><span class="lab">THE DAY IN UTC</span><span><b>03:59</b> asteroid sampled</span><span><b>08:00</b> Gambia votes</span><span><b>12:30</b> Chelsea–Liverpool</span><span><b>13:09</b> bitcoin low</span><span><b>14:00</b> F1 pole</span><span><b>19:17</b> Hasan executed</span></div>
 
 <div class="big">
  <div class="card"><span class="num">1</span>
@@ -95,7 +101,7 @@ footer b{color:#f2c14e}
   <div class="body"><div class="tag">GULF · SAUDI ARABIA · YEMEN</div><h2>Saudis vow "decisive" Houthi response</h2>
   <p>A missile at Riyadh was shot down. Off the UAE, an Indian tanker with 33 crew was hit and set ablaze; all safe.</p>
   <div class="why"><b>WHY IT MATTERS</b> War now spans Yemen, Hormuz, Riyadh.</div>
-  <div class="foot"><span class="src">Saudi-led coalition (SPA) · UKMTO · Reuters</span><span class="chip off">OFFICIAL</span></div></div></div>
+  <div class="foot"><span class="src">SPA · UKMTO · Reuters</span><span class="chip off">OFFICIAL</span></div></div></div>
 
  <div class="card"><span class="num">3</span>
   <div class="art" style="background:#3b3f47;align-items:flex-end"><svg width="330" height="82" viewBox="0 0 330 82">
@@ -117,8 +123,8 @@ footer b{color:#f2c14e}
   <div class="body"><div class="tag">UKRAINE · WAR</div><h3>12 killed as Kyiv, Kaniv dam hit</h3><p>123 drones, 25 cruise missiles overnight.</p><div class="foot"><span class="src">Zelenskiy · Reuters</span><span class="chip ok">CONFIRMED</span></div></div></div>
  <div class="card"><span class="num">5</span><div class="art" style="background:#e9e0cc"><svg width="190" height="46" viewBox="0 0 190 46"><rect x="40" y="30" width="110" height="10" fill="#8a1538"/><rect x="60" y="12" width="70" height="18" fill="#fff" stroke="#8a1538" stroke-width="2"/><text x="95" y="25" font-size="10" font-weight="bold" fill="#8a1538" text-anchor="middle" font-family="DejaVu Sans">DOHA FORUM</text><g fill="#33415f"><circle cx="58" cy="10" r="4"/><circle cx="132" cy="10" r="4"/></g></svg></div>
   <div class="body"><div class="tag">QATAR · DIPLOMACY</div><h3>Guterres slams Gaza "punishment"</h3><p>Qatar: US-Iran talks stalled.</p><div class="foot"><span class="src">AP · Arab News</span><span class="chip ok">CONFIRMED</span></div></div></div>
- <div class="card"><span class="num">6</span><div class="art" style="background:#fbeed6"><svg width="190" height="46" viewBox="0 0 190 46"><circle cx="40" cy="23" r="17" fill="#f2a900"/><text x="40" y="30" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle" font-family="DejaVu Sans">B</text><polyline points="70,8 92,12 108,10 124,26 140,22 168,40" fill="none" stroke="#b3261e" stroke-width="4"/><polygon points="160,42 176,44 170,30" fill="#b3261e"/></svg></div>
-  <div class="body"><div class="tag">MARKETS · CRYPTO</div><h3>Bitcoin sinks to $40,833</h3><p>Lowest since Jan 2024; worst week since 2020.</p><div class="foot"><span class="src">Reuters · Binance</span><span class="chip ok">CONFIRMED</span></div></div></div>
+ <div class="card"><span class="num">6</span><div class="art" style="background:#1a1f33"><svg width="190" height="46" viewBox="0 0 190 46"><rect x="0" y="32" width="190" height="14" fill="#3a3f4c"/><g fill="#fff"><rect x="10" y="32" width="6" height="3"/><rect x="22" y="32" width="6" height="3"/><rect x="34" y="32" width="6" height="3"/></g><polygon points="70,30 84,24 124,24 140,30 140,34 70,34" fill="#1e3f8f"/><rect x="96" y="20" width="14" height="5" fill="#d71920"/><circle cx="80" cy="35" r="5" fill="#111"/><circle cx="130" cy="35" r="5" fill="#111"/><text x="166" y="22" font-size="13" font-weight="bold" fill="#f2c14e" text-anchor="middle" font-family="DejaVu Sans">P1</text><g fill="#f2c14e"><circle cx="30" cy="8" r="2"/><circle cx="60" cy="6" r="2"/><circle cx="150" cy="6" r="2"/></g></svg></div>
+  <div class="body"><div class="tag">UAE · FORMULA 1</div><h3>Hadjar takes first F1 pole</h3><p>Beats champion Antonelli in Abu Dhabi.</p><div class="foot"><span class="src">FIA · Reuters</span><span class="chip ok">CONFIRMED</span></div></div></div>
  <div class="card"><span class="num">7</span><div class="art" style="background:#e3ecdf"><svg width="190" height="46" viewBox="0 0 190 46"><rect x="0" y="0" width="190" height="15" fill="#ce1126"/><rect x="0" y="15" width="190" height="2" fill="#fff"/><rect x="0" y="17" width="190" height="12" fill="#0c1c8c"/><rect x="0" y="29" width="190" height="2" fill="#fff"/><rect x="0" y="31" width="190" height="15" fill="#3a7728"/><g fill="#fff" stroke="#333" stroke-width="1"><ellipse cx="95" cy="23" rx="22" ry="14"/></g><g fill="#555"><circle cx="88" cy="20" r="3"/><circle cx="96" cy="26" r="3"/><circle cx="103" cy="19" r="3"/></g></svg></div>
   <div class="body"><div class="tag">GAMBIA · ELECTION</div><h3>Gambians vote with marbles</h3><p>Barrow seeks a third term; count goes on overnight.</p><div class="foot"><span class="src">IEC · Reuters</span><span class="chip off">OFFICIAL</span></div></div></div>
  <div class="card"><span class="num">8</span><div class="art" style="background:#efe2c9"><svg width="190" height="46" viewBox="0 0 190 46"><rect x="0" y="36" width="190" height="10" fill="#8a7a62"/><g fill="#fff" stroke="#333" stroke-width="1.5"><rect x="40" y="20" width="44" height="16" rx="4"/><rect x="96" y="20" width="44" height="16" rx="4"/></g><g fill="#333"><circle cx="50" cy="38" r="4"/><circle cx="74" cy="38" r="4"/><circle cx="106" cy="38" r="4"/><circle cx="130" cy="38" r="4"/></g><g fill="#7a5a3a"><circle cx="152" cy="10" r="3.5"/><circle cx="162" cy="16" r="3"/><circle cx="146" cy="18" r="2.5"/></g></svg></div>
@@ -128,10 +134,10 @@ footer b{color:#f2c14e}
 <div class="row">
  <div class="card"><span class="num">9</span><div class="art" style="background:#efe6d6"><svg width="190" height="46" viewBox="0 0 190 46"><g fill="#a58a62"><polygon points="30,40 30,24 46,14 62,24 62,40"/><polygon points="80,40 80,24 96,14 112,24 112,40"/><polygon points="130,40 130,24 146,14 162,24 162,40"/></g><g fill="#f08a24"><path d="M90 16 q-4 -10 4 -14 q2 6 4 6 q0 -6 4 -8 q3 8 -2 16z"/><path d="M140 16 q-4 -10 4 -14 q2 6 4 6 q0 -6 4 -8 q3 8 -2 16z"/></g></svg></div>
   <div class="body"><div class="tag">NIGERIA · VIOLENCE</div><h3>30 killed in Plateau village raids</h3><p>Homes, churches burned in Barkin Ladi.</p><div class="foot"><span class="src">Youth group · Reuters</span><span class="chip claim">CLAIM</span></div></div></div>
- <div class="card"><span class="num">10</span><div class="art" style="background:#d6e6f2"><svg width="190" height="46" viewBox="0 0 190 46"><rect x="0" y="32" width="190" height="14" fill="#5b8db8"/><polygon points="20,32 30,22 80,22 86,32" fill="#fff" stroke="#1f4e99"/><polygon points="110,32 118,20 172,20 178,32" fill="#d8dce2" stroke="#555"/><path d="M118 22 Q100 4 82 22" stroke="#8fd3ff" stroke-width="4" fill="none"/></svg></div>
-  <div class="body"><div class="tag">SOUTH CHINA SEA</div><h3>China hoses Philippine ship</h3><p>Manila disputes the claim.</p><div class="foot"><span class="src">China Coast Guard · Reuters</span><span class="chip off">OFFICIAL</span></div></div></div>
- <div class="card"><span class="num">11</span><div class="art" style="background:#e8e4f0"><svg width="190" height="46" viewBox="0 0 190 46"><rect x="60" y="10" width="70" height="30" rx="3" fill="#fff" stroke="#14233c" stroke-width="2"/><rect x="82" y="6" width="26" height="6" fill="#14233c"/><polyline points="72,26 80,32 96,16" fill="none" stroke="#d71920" stroke-width="4"/><text x="114" y="31" font-size="10" font-weight="bold" fill="#14233c" text-anchor="middle" font-family="DejaVu Sans">x2</text></svg></div>
-  <div class="body"><div class="tag">NEW ZEALAND · ELECTION</div><h3>Labour wins a 2nd recount</h3><p>Blow to Luxon's coalition hopes.</p><div class="foot"><span class="src">Electoral Commission</span><span class="chip off">OFFICIAL</span></div></div></div>
+ <div class="card"><span class="num">10</span><div class="art" style="background:#0f1630"><svg width="190" height="46" viewBox="0 0 190 46"><g fill="#fff"><circle cx="12" cy="8" r="1"/><circle cx="40" cy="30" r="1"/><circle cx="170" cy="10" r="1"/><circle cx="150" cy="38" r="1"/></g><path d="M60 44 Q70 26 96 28 Q124 26 132 44Z" fill="#7d7468"/><g fill="#5f574d"><circle cx="84" cy="36" r="3"/><circle cx="110" cy="38" r="2.5"/></g><rect x="88" y="6" width="22" height="12" fill="#d9a521"/><rect x="62" y="9" width="24" height="6" fill="#3b66b0"/><rect x="112" y="9" width="24" height="6" fill="#3b66b0"/><line x1="99" y1="18" x2="99" y2="29" stroke="#ccc" stroke-width="2"/></svg></div>
+  <div class="body"><div class="tag">CHINA · SPACE</div><h3>Tianwen-2 grabs asteroid samples</h3><p>First touch on quasi-moon Kamoʻoalewa.</p><div class="foot"><span class="src">CNSA · SpaceNews</span><span class="chip off">OFFICIAL</span></div></div></div>
+ <div class="card"><span class="num">11</span><div class="art" style="background:#9aa7b4"><svg width="190" height="46" viewBox="0 0 190 46"><g stroke="#e8eef4" stroke-width="1.5"><line x1="20" y1="0" x2="14" y2="12"/><line x1="60" y1="0" x2="54" y2="12"/><line x1="100" y1="0" x2="94" y2="12"/><line x1="140" y1="0" x2="134" y2="12"/><line x1="176" y1="0" x2="170" y2="12"/></g><g fill="#f1ece2"><polygon points="16,34 34,14 52,34"/><polygon points="62,34 80,14 98,34"/><polygon points="108,34 126,14 144,34"/><polygon points="150,34 166,16 182,34"/></g><rect x="0" y="32" width="190" height="14" fill="#4f7ea8"/><g stroke="#cfe3f3" stroke-width="1.5" fill="none"><path d="M6 39 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0"/></g></svg></div>
+  <div class="body"><div class="tag">GAZA · HUMANITARIAN</div><h3>Storms flood 12 Gaza camps</h3><p>4,000+ hit; WHO warns of meningitis.</p><div class="foot"><span class="src">Gaza govt · WHO</span><span class="chip warn">REPORTED</span></div></div></div>
  <div class="card"><span class="num">12</span><div class="art" style="background:#f1e3d3"><svg width="190" height="46" viewBox="0 0 190 46"><g fill="#6d4c2f"><rect x="60" y="14" width="14" height="28" rx="3"/><rect x="64" y="6" width="6" height="9"/><rect x="88" y="14" width="14" height="28" rx="3"/><rect x="92" y="6" width="6" height="9"/></g><line x1="54" y1="4" x2="110" y2="44" stroke="#b3261e" stroke-width="4"/><text x="146" y="32" font-size="18" font-weight="bold" fill="#b3261e" text-anchor="middle" font-family="DejaVu Serif">37</text></svg></div>
   <div class="body"><div class="tag">INDIA · HEALTH</div><h3>Odisha toxic-liquor toll hits 37</h3><p>Five more die in Balasore hospitals.</p><div class="foot"><span class="src">Officials · PTI</span><span class="chip ok">CONFIRMED</span></div></div></div>
  <div class="card"><span class="num">13</span><div class="art" style="background:#dbe9d3"><svg width="190" height="46" viewBox="0 0 190 46"><rect x="0" y="0" width="190" height="46" fill="#4f8a3c"/><line x1="95" y1="0" x2="95" y2="46" stroke="#fff" stroke-width="2"/><circle cx="95" cy="23" r="12" fill="none" stroke="#fff" stroke-width="2"/><text x="48" y="30" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle" font-family="DejaVu Sans">3</text><text x="142" y="30" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle" font-family="DejaVu Sans">0</text></svg></div>
@@ -157,21 +163,20 @@ footer b{color:#f2c14e}
    <g font-family="DejaVu Sans" font-size="9" font-weight="bold" text-anchor="middle" fill="#fff">
     <g stroke="#fff" stroke-width="1.2" fill="#b3261e">
     <circle cx="65" cy="-21" r="7.5"/><circle cx="55" cy="-26" r="7.5"/><circle cx="-97" cy="-33" r="7.5"/>
-    <circle cx="31" cy="-48" r="7.5"/><circle cx="51" cy="-25" r="7.5"/><circle cx="-60" cy="-50" r="7.5"/>
+    <circle cx="31" cy="-48" r="7.5"/><circle cx="51" cy="-25" r="7.5"/><circle cx="66" cy="-9" r="7.5"/>
     <circle cx="-17" cy="-12" r="7.5"/><circle cx="-68" cy="-8" r="7.5"/><circle cx="8" cy="-8" r="7.5"/>
-    <circle cx="117" cy="-21" r="7.5"/><circle cx="165" cy="51" r="7.5"/><circle cx="85" cy="-22" r="7.5"/>
+    <circle cx="117" cy="-21" r="7.5"/><circle cx="29" cy="-31" r="7.5"/><circle cx="85" cy="-22" r="7.5"/>
     <circle cx="-1" cy="-46" r="7.5"/></g>
     <text x="65" y="-17.8">1</text><text x="55" y="-37">2</text><text x="-97" y="-29.8">3</text>
-    <text x="31" y="-44.8">4</text><text x="51" y="-14">5</text><text x="-60" y="-46.8">6</text>
+    <text x="31" y="-44.8">4</text><text x="51" y="-14">5</text><text x="66" y="-5.8">6</text>
     <text x="-17" y="-8.8">7</text><text x="-68" y="-4.8">8</text><text x="8" y="-4.8">9</text>
-    <g font-size="8"><text x="117" y="-18.1">10</text><text x="165" y="53.9">11</text><text x="85" y="-19.1">12</text><text x="-1" y="-43.1">13</text></g>
+    <g font-size="8"><text x="117" y="-18.1">10</text><text x="29" y="-28.1">11</text><text x="85" y="-19.1">12</text><text x="-1" y="-43.1">13</text></g>
    </g></svg>
-  <div style="font-size:10.5px;line-height:13.5px;color:#333;margin-top:2px">1 Pakistan · 2 Saudi/UAE · 3 Texas · 4 Ukraine · 5 Qatar · 6 markets · 7 Gambia · 8 Venezuela · 9 Nigeria · 10 S. China Sea · 11 New Zealand · 12 India · 13 London</div>
+  <div style="font-size:10.5px;line-height:13.5px;color:#333;margin-top:2px">1 Pakistan · 2 Saudi/UAE · 3 Texas · 4 Ukraine · 5 Qatar · 6 Abu Dhabi · 7 Gambia · 8 Venezuela · 9 Nigeria · 10 China (space) · 11 Gaza · 12 India · 13 London</div>
  </div>
- <div class="box"><div class="t">ALSO ON SATURDAY 5 DECEMBER · 16 MORE</div>
+ <div class="box"><div class="t">ALSO ON SATURDAY 5 DECEMBER · 22 MORE</div>
   <div class="bl">
    <div><b>UAE</b>2nd tanker hit off Dibba, crew status unknown</div>
-   <div><b>WOMEN'S WC</b>England, Iceland book Brazil 2027</div>
    <div><b>IRAN</b>Guards claim 5 tankers set ablaze in strait</div>
    <div><b>DOHA</b>Iran and Saudi foreign ministers meet</div>
    <div><b>IRAN</b>Araghchi: war "can go out of control"</div>
@@ -181,17 +186,24 @@ footer b{color:#f2c14e}
    <div><b>UKRAINE</b>Glide bomb kills 2 in Zaporizhzhia region</div>
    <div><b>USA</b>Trump hails Hasan execution as "justice"</div>
    <div><b>NYC</b>Thousands march for chef beaten on subway</div>
-   <div><b>CRYPTO</b>$4.3bn of leveraged bets wiped out in 24h</div>
+   <div><b>CRYPTO</b>Bitcoin $40,833, lowest since Jan 2024</div>
+   <div><b>NZ</b>Labour wins 2nd recount, blow to Luxon</div>
+   <div><b>GREECE</b>Tax portal offline 3 hrs after cyberattack</div>
+   <div><b>UGANDA</b>Bus-taxi crash in Kassanda kills 10</div>
+   <div><b>INDIA</b>SpiceJet halts scheduled flights to 10 Dec</div>
+   <div><b>NAURU</b>HIV tests for Fiji arrivals; WHO objects</div>
    <div><b>SOCCER</b>Villa fight back from 3-0 down: 3-3</div>
    <div><b>SOCCER</b>Brentford 1-1 Man City; Leeds beat Ipswich</div>
+   <div><b>WOMEN'S WC</b>England, Iceland book Brazil 2027</div>
    <div><b>WOMEN'S WC</b>Ghana, S. Africa into final playoff</div>
    <div><b>INDIA</b>Man-eating tiger escapes Chennai zoo</div>
+   <div><b>S. CHINA SEA</b>China hoses Philippine ship</div>
   </div>
  </div>
 </div>
 
 <footer>
- <b>DATE CHECK — happened Friday 4 Dec, so left out:</b> US F-16 down near Hormuz · US hits Iran mine drone (Thu) · Fujian tunnel fire (26 dead) · Bolton jailed · US jobs −6K · stock closes (no trading Sat) · Nigeria raids ran Thu–Fri, first reported Sat<br>
- <b>CONFIRMED</b> 2+ outlets · <b>OFFICIAL</b> government or court record · <b>CLAIM</b> one side, unverified · drawings are illustrations, not photos
+ <b>DATE CHECK — 4 Dec, left out:</b> US F-16 down near Hormuz · Fujian tunnel fire · Sydney 40°C heat · chess game 9 (Sat was a rest day) · Bolton jailed · US jobs −6K<br>
+ <b>CONFIRMED</b> 2+ outlets · <b>OFFICIAL</b> govt or court record · <b>REPORTED</b> one outlet · <b>CLAIM</b> one side, unverified · drawings are illustrations
 </footer>
 </body></html>
