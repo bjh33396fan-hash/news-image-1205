@@ -1,6 +1,6 @@
-// ROLE: entry point. Saturday 5 December 2026 in one picture: 35 world stories from six continents
-// (13 illustrated cards, 22 briefs), each one dated that day, plus a map and a date check of the Friday
-// stories left out. The picture is entry.png beside this file (rendered from src/page.html); this program
+// ROLE: entry point. Saturday 5 December 2026 in one picture: 35 world stories from six continents and
+// space (13 illustrated cards, 22 briefs), each one dated that day, with a UTC timeline, a count by
+// continent, a map and a date check of the Friday stories left out. The picture is entry.png beside this file (rendered from src/page.html); this program
 // copies those exact bytes to /output/entry.png, so two runs always write identical bytes.
 // Node 22, standard library only.
 //
